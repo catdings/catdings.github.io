@@ -207,5 +207,14 @@
   "caption": "Kubernetes, explained by cats. Kubernetes doesn't take orders, it takes goals. Write '3 copies', and it keeps 3 running, even when a machine dies.\n\n#kubernetes #devops #cloud #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3733,
   "status": "queued"
+ },
+ {
+  "slug": "two-factor",
+  "version": "two-factor_v1",
+  "at": "2026-12-13T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/two-factor-20261213-1800.mp4",
+  "caption": "Two-factor codes, explained by cats. That 6-digit code in your authenticator app works offline. Your phone and the site share one secret and mix it with the time, so a stolen password isn't enough.\n\n#2fa #cybersecurity #passwords #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 4033,
+  "status": "queued"
  }
 ]
