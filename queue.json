@@ -180,14 +180,5 @@
   "media_id": "17995822119059410",
   "permalink": "https://www.instagram.com/reel/DgQPAeHT5wb/",
   "posted_at": "2026-11-27T17:38+00:00"
- },
- {
-  "slug": "gps",
-  "version": "gps_v2",
-  "at": "2026-12-11T05:00:00+00:00",
-  "video_url": "https://catdings.github.io/v/gps-20261211-1200.mp4",
-  "caption": "GPS, explained by cats. Your phone never talks to GPS satellites. It times their signals, turns the delay into distance, and works out where you are.\n\n#gps #howitworks #satellites #CATding #tech #learnontiktok #catmemes",
-  "thumb_offset_ms": 3300,
-  "status": "queued"
  }
 ]
