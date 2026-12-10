@@ -189,5 +189,14 @@
   "caption": "GPS, explained by cats. Your phone never talks to GPS satellites. It times their signals, turns the delay into distance, and works out where you are.\n\n#gps #howitworks #satellites #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3300,
   "status": "queued"
+ },
+ {
+  "slug": "dns",
+  "version": "dns_v1",
+  "at": "2026-12-11T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/dns-20261211-1800.mp4",
+  "caption": "DNS, explained by cats. Your phone can't open a website by its name. DNS asks three servers to turn the name into a number, then remembers the answer.\n\n#dns #howtheinternetworks #networking #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 4500,
+  "status": "queued"
  }
 ]
