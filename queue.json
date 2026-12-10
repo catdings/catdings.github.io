@@ -198,5 +198,14 @@
   "caption": "DNS, explained by cats. Your phone can't open a website by its name. DNS asks three servers to turn the name into a number, then remembers the answer.\n\n#dns #howtheinternetworks #networking #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 4500,
   "status": "queued"
+ },
+ {
+  "slug": "kubernetes",
+  "version": "kubernetes_v1",
+  "at": "2026-12-12T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/kubernetes-20261212-1800.mp4",
+  "caption": "Kubernetes, explained by cats. Kubernetes doesn't take orders, it takes goals. Write '3 copies', and it keeps 3 running, even when a machine dies.\n\n#kubernetes #devops #cloud #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3733,
+  "status": "queued"
  }
 ]
