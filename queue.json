@@ -220,5 +220,14 @@
   "caption": "Two-factor codes, explained by cats. That 6-digit code in your authenticator app works offline. Your phone and the site share one secret and mix it with the time, so a stolen password isn't enough.\n\n#2fa #cybersecurity #passwords #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 4033,
   "status": "queued"
+ },
+ {
+  "slug": "streaming",
+  "version": "streaming_v1",
+  "at": "2026-12-14T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/streaming-20261214-1800.mp4",
+  "caption": "Adaptive streaming, explained by cats. Your video gets blurry on purpose. It's cut into chunks of a few seconds, each in several qualities, and your player picks the next one to match your speed, so it never has to stop.\n\n#streaming #howtheinternetworks #video #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 2967,
+  "status": "queued"
  }
 ]
