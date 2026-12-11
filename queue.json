@@ -328,5 +328,14 @@
   "caption": "OTP scams, explained by cats. The 'bank' calls to cancel a strange payment and asks for the code you just got. That code logs them in as you. OJK: never share your OTP, PIN or password, and bank staff will never ask.\n\n#otp #scam #indonesia #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3267,
   "status": "queued"
+ },
+ {
+  "slug": "password-managers",
+  "version": "password-managers_v1",
+  "at": "2026-12-26T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/password-managers-20261226-1800.mp4",
+  "caption": "Password managers, explained by cats. Reuse one password and one leak opens every account. A password manager makes a different random password for each site and locks them in a vault, so you only remember one.\n\n#passwords #cybersecurity #passwordmanager #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3867,
+  "status": "queued"
  }
 ]
