@@ -229,5 +229,14 @@
   "caption": "Adaptive streaming, explained by cats. Your video gets blurry on purpose. It's cut into chunks of a few seconds, each in several qualities, and your player picks the next one to match your speed, so it never has to stop.\n\n#streaming #howtheinternetworks #video #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2967,
   "status": "queued"
+ },
+ {
+  "slug": "qr-codes",
+  "version": "qr-codes_v1",
+  "at": "2026-12-15T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/qr-codes-20261215-1800.mp4",
+  "caption": "QR codes, explained by cats. A QR code is a link written in dots, with three corner squares so your camera can find it and spare repair data so it works even when scratched. The catch: a fake sticker works too.\n\n#qrcode #howitworks #cybersecurity #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3700,
+  "status": "queued"
  }
 ]
