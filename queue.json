@@ -310,5 +310,14 @@
   "caption": "Screen colours, explained by cats. Your screen has no white or yellow pixels. Every colour is tiny red, green and blue lights mixed at 256 levels each: about 16.7 million colours.\n\n#pixels #howitworks #rgb #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3867,
   "status": "queued"
+ },
+ {
+  "slug": "lookalike-links",
+  "version": "lookalike-links_v1",
+  "at": "2026-12-24T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/lookalike-links-20261224-1800.mp4",
+  "caption": "Fake links, explained by cats. One swapped letter (rn for m) or a real name on the wrong side of the dots sends you to a fake login page. Read the domain right to left, or open the app yourself.\n\n#phishing #cybersecurity #scam #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3700,
+  "status": "queued"
  }
 ]
