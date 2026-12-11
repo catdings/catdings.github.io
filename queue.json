@@ -283,5 +283,14 @@
   "caption": "SQL injection, explained by cats. If a site glues your input into its database command, the right 'name' can delete a whole table. The fix: send the input separately as a parameter, so text stays text.\n\n#sqlinjection #cybersecurity #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2833,
   "status": "queued"
+ },
+ {
+  "slug": "cdn",
+  "version": "cdn_v1",
+  "at": "2026-12-21T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/cdn-20261221-1800.mp4",
+  "caption": "CDNs, explained by cats. A site from America loads instantly in Jakarta because you're not talking to America. A CDN keeps copies close to you, so each trip takes milliseconds, not a tenth of a second.\n\n#cdn #howtheinternetworks #indonesia #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 2667,
+  "status": "queued"
  }
 ]
