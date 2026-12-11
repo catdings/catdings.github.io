@@ -355,5 +355,14 @@
   "caption": "Load balancers, explained by cats. Big sites survive sale day because a load balancer hands each request to one of many servers, skips the broken ones, and can add more when the crowd grows.\n\n#loadbalancing #systemdesign #howitworks #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 4267,
   "status": "queued"
+ },
+ {
+  "slug": "bluetooth-pairing",
+  "version": "bluetooth-pairing_v1",
+  "at": "2026-12-29T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/bluetooth-pairing-20261229-1800.mp4",
+  "caption": "Bluetooth pairing, explained by cats. That six-digit number when you pair isn't decoration. It's computed from the keys each device received, so if anything sits in the middle, the numbers don't match.\n\n#bluetooth #cybersecurity #howitworks #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3367,
+  "status": "queued"
  }
 ]
