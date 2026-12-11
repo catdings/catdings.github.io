@@ -256,5 +256,14 @@
   "caption": "Incognito mode, explained by cats. Incognito only makes your own browser forget: no history, cookies or form data after you close it. Your office network, internet provider and the website still see you.\n\n#privacy #incognito #cybersecurity #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3967,
   "status": "queued"
+ },
+ {
+  "slug": "ai-tokens",
+  "version": "ai-tokens_v1",
+  "at": "2026-12-18T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/ai-tokens-20261218-1800.mp4",
+  "caption": "AI tokens, explained by cats. AI doesn't read letters. Your text is chopped into tokens, whole words or pieces, and each becomes a number. That's why it can miscount the r's in strawberry.\n\n#ai #llm #tokens #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3800,
+  "status": "queued"
  }
 ]
