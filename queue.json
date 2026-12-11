@@ -373,5 +373,14 @@
   "caption": "Password hashing, explained by cats. Good sites never store your password, only a one-way scramble of it. At login they scramble what you type and compare. Stolen scrambles can't be reversed, only guessed, so weak passwords still fall.\n\n#passwords #cybersecurity #hashing #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 4233,
   "status": "queued"
+ },
+ {
+  "slug": "undo-stack",
+  "version": "undo-stack_v2",
+  "at": "2026-12-31T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/undo-stack-20261231-1800.mp4",
+  "caption": "Undo, explained by cats. Undo is a stack, like a pile of plates: every action goes on top and undo always takes the top one first. In Python that's append and pop.\n\n#python #datastructures #coding #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3167,
+  "status": "queued"
  }
 ]
