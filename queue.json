@@ -238,5 +238,14 @@
   "caption": "QR codes, explained by cats. A QR code is a link written in dots, with three corner squares so your camera can find it and spare repair data so it works even when scratched. The catch: a fake sticker works too.\n\n#qrcode #howitworks #cybersecurity #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3700,
   "status": "queued"
+ },
+ {
+  "slug": "tap-to-pay",
+  "version": "tap-to-pay_v1",
+  "at": "2026-12-16T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/tap-to-pay-20261216-1800.mp4",
+  "caption": "Tap to pay, explained by cats. Your card has no battery: the reader powers it. Then it makes a brand-new code for every payment, so a copied tap is useless.\n\n#contactless #nfc #cybersecurity #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3733,
+  "status": "queued"
  }
 ]
