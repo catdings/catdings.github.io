@@ -274,5 +274,14 @@
   "caption": "Binary, explained by cats. Give each finger a value, 1, 2, 4, 8, 16, and one hand counts to 31. That's binary: on and off can write every number, even letters.\n\n#binary #computerscience #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2833,
   "status": "queued"
+ },
+ {
+  "slug": "sql-injection",
+  "version": "sql-injection_v1",
+  "at": "2026-12-20T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/sql-injection-20261220-1800.mp4",
+  "caption": "SQL injection, explained by cats. If a site glues your input into its database command, the right 'name' can delete a whole table. The fix: send the input separately as a parameter, so text stays text.\n\n#sqlinjection #cybersecurity #coding #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 2833,
+  "status": "queued"
  }
 ]
