@@ -364,5 +364,14 @@
   "caption": "Bluetooth pairing, explained by cats. That six-digit number when you pair isn't decoration. It's computed from the keys each device received, so if anything sits in the middle, the numbers don't match.\n\n#bluetooth #cybersecurity #howitworks #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3367,
   "status": "queued"
+ },
+ {
+  "slug": "password-hashing",
+  "version": "password-hashing_v1",
+  "at": "2026-12-30T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/password-hashing-20261230-1800.mp4",
+  "caption": "Password hashing, explained by cats. Good sites never store your password, only a one-way scramble of it. At login they scramble what you type and compare. Stolen scrambles can't be reversed, only guessed, so weak passwords still fall.\n\n#passwords #cybersecurity #hashing #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 4233,
+  "status": "queued"
  }
 ]
