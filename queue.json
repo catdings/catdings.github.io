@@ -319,5 +319,14 @@
   "caption": "Fake links, explained by cats. One swapped letter (rn for m) or a real name on the wrong side of the dots sends you to a fake login page. Read the domain right to left, or open the app yourself.\n\n#phishing #cybersecurity #scam #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3700,
   "status": "queued"
+ },
+ {
+  "slug": "otp-scam",
+  "version": "otp-scam_v1",
+  "at": "2026-12-25T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/otp-scam-20261225-1800.mp4",
+  "caption": "OTP scams, explained by cats. The 'bank' calls to cancel a strange payment and asks for the code you just got. That code logs them in as you. OJK: never share your OTP, PIN or password, and bank staff will never ask.\n\n#otp #scam #indonesia #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3267,
+  "status": "queued"
  }
 ]
