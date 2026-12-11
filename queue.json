@@ -292,5 +292,14 @@
   "caption": "CDNs, explained by cats. A site from America loads instantly in Jakarta because you're not talking to America. A CDN keeps copies close to you, so each trip takes milliseconds, not a tenth of a second.\n\n#cdn #howtheinternetworks #indonesia #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2667,
   "status": "queued"
+ },
+ {
+  "slug": "touchscreens",
+  "version": "touchscreens_v1",
+  "at": "2026-12-22T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/touchscreens-20261222-1800.mp4",
+  "caption": "Touchscreens, explained by cats. Your touchscreen doesn't feel pressure, it feels electricity. A finger or a salty sausage conducts and changes the charge under the glass; a glove doesn't.\n\n#touchscreen #howitworks #science #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3433,
+  "status": "queued"
  }
 ]
