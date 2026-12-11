@@ -247,5 +247,14 @@
   "caption": "Tap to pay, explained by cats. Your card has no battery: the reader powers it. Then it makes a brand-new code for every payment, so a copied tap is useless.\n\n#contactless #nfc #cybersecurity #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3733,
   "status": "queued"
+ },
+ {
+  "slug": "incognito",
+  "version": "incognito_v2",
+  "at": "2026-12-17T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/incognito-20261217-1800.mp4",
+  "caption": "Incognito mode, explained by cats. Incognito only makes your own browser forget: no history, cookies or form data after you close it. Your office network, internet provider and the website still see you.\n\n#privacy #incognito #cybersecurity #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3967,
+  "status": "queued"
  }
 ]
