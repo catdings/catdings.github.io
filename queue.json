@@ -346,5 +346,14 @@
   "caption": "Zip files, explained by cats. A zip file doesn't delete anything. It writes a repeat once and leaves a short note pointing back to it, so 5,000 bytes of meows become 32, and unzip rebuilds every byte.\n\n#compression #howitworks #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3767,
   "status": "queued"
+ },
+ {
+  "slug": "load-balancer",
+  "version": "load-balancer_v1",
+  "at": "2026-12-28T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/load-balancer-20261228-1800.mp4",
+  "caption": "Load balancers, explained by cats. Big sites survive sale day because a load balancer hands each request to one of many servers, skips the broken ones, and can add more when the crowd grows.\n\n#loadbalancing #systemdesign #howitworks #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 4267,
+  "status": "queued"
  }
 ]
