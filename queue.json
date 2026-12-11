@@ -265,5 +265,14 @@
   "caption": "AI tokens, explained by cats. AI doesn't read letters. Your text is chopped into tokens, whole words or pieces, and each becomes a number. That's why it can miscount the r's in strawberry.\n\n#ai #llm #tokens #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3800,
   "status": "queued"
+ },
+ {
+  "slug": "binary",
+  "version": "binary_v1",
+  "at": "2026-12-19T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/binary-20261219-1800.mp4",
+  "caption": "Binary, explained by cats. Give each finger a value, 1, 2, 4, 8, 16, and one hand counts to 31. That's binary: on and off can write every number, even letters.\n\n#binary #computerscience #coding #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 2833,
+  "status": "queued"
  }
 ]
