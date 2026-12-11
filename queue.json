@@ -391,5 +391,14 @@
   "caption": "PIN lockouts, explained by cats. A four-digit PIN has only 10,000 options. Your phone makes each wrong guess cost more time (a minute, five, fifteen, an hour...), so trying them all becomes impossible.\n\n#cybersecurity #howitworks #phone #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 5600,
   "status": "queued"
+ },
+ {
+  "slug": "https",
+  "version": "https_v2",
+  "at": "2027-01-02T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/https-20270102-1800.mp4",
+  "caption": "HTTPS, explained by cats. The padlock means nobody on your Wi-Fi can read what you send, and that the site owns its name. It doesn't mean the site is honest.\n\n#https #cybersecurity #onlinesafety #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3900,
+  "status": "queued"
  }
 ]
