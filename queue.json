@@ -337,5 +337,14 @@
   "caption": "Password managers, explained by cats. Reuse one password and one leak opens every account. A password manager makes a different random password for each site and locks them in a vault, so you only remember one.\n\n#passwords #cybersecurity #passwordmanager #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3867,
   "status": "queued"
+ },
+ {
+  "slug": "compression",
+  "version": "compression_v1",
+  "at": "2026-12-27T11:00:00+00:00",
+  "video_url": "https://catdings.github.io/v/compression-20261227-1800.mp4",
+  "caption": "Zip files, explained by cats. A zip file doesn't delete anything. It writes a repeat once and leaves a short note pointing back to it, so 5,000 bytes of meows become 32, and unzip rebuilds every byte.\n\n#compression #howitworks #coding #CATding #tech #learnontiktok #catmemes",
+  "thumb_offset_ms": 3767,
+  "status": "queued"
  }
 ]
