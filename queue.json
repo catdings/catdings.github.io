@@ -201,7 +201,11 @@
   "video_url": "https://catdings.github.io/v/dns-20261211-1800.mp4",
   "caption": "DNS, explained by cats. Your phone can't open a website by its name. DNS asks three servers to turn the name into a number, then remembers the answer.\n\n#dns #howtheinternetworks #networking #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 4500,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18158282836539666",
+  "permalink": "https://www.instagram.com/reel/Dg0C82ouLhv/",
+  "posted_at": "2026-12-11T15:25+00:00"
  },
  {
   "slug": "kubernetes",
