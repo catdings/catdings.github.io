@@ -214,7 +214,11 @@
   "video_url": "https://catdings.github.io/v/kubernetes-20261212-1800.mp4",
   "caption": "Kubernetes, explained by cats. Kubernetes doesn't take orders, it takes goals. Write '3 copies', and it keeps 3 running, even when a machine dies.\n\n#kubernetes #devops #cloud #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3733,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18157992544549620",
+  "permalink": "https://www.instagram.com/reel/Dg2LGNkzW1a/",
+  "posted_at": "2026-12-12T11:15+00:00"
  },
  {
   "slug": "two-factor",
