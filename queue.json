@@ -227,7 +227,11 @@
   "video_url": "https://catdings.github.io/v/two-factor-20261213-1800.mp4",
   "caption": "Two-factor codes, explained by cats. That 6-digit code in your authenticator app works offline. Your phone and the site share one secret and mix it with the time, so a stolen password isn't enough.\n\n#2fa #cybersecurity #passwords #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 4033,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18419006281092440",
+  "permalink": "https://www.instagram.com/reel/Dg5aKAohUqK/",
+  "posted_at": "2026-12-13T17:24+00:00"
  },
  {
   "slug": "streaming",
