@@ -240,7 +240,11 @@
   "video_url": "https://catdings.github.io/v/streaming-20261214-1800.mp4",
   "caption": "Adaptive streaming, explained by cats. Your video gets blurry on purpose. It's cut into chunks of a few seconds, each in several qualities, and your player picks the next one to match your speed, so it never has to stop.\n\n#streaming #howtheinternetworks #video #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2967,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18134935915840963",
+  "permalink": "https://www.instagram.com/reel/Dg9Ejn9sB7b/",
+  "posted_at": "2026-12-15T03:32+00:00"
  },
  {
   "slug": "qr-codes",
