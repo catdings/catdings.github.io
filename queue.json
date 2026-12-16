@@ -266,7 +266,11 @@
   "video_url": "https://catdings.github.io/v/tap-to-pay-20261216-1800.mp4",
   "caption": "Tap to pay, explained by cats. Your card has no battery: the reader powers it. Then it makes a brand-new code for every payment, so a copied tap is useless.\n\n#contactless #nfc #cybersecurity #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3733,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18137381254826463",
+  "permalink": "https://www.instagram.com/reel/DhBaDsYhc1S/",
+  "posted_at": "2026-12-16T19:57+00:00"
  },
  {
   "slug": "incognito",
