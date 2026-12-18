@@ -292,7 +292,11 @@
   "video_url": "https://catdings.github.io/v/ai-tokens-20261218-1800.mp4",
   "caption": "AI tokens, explained by cats. AI doesn't read letters. Your text is chopped into tokens, whole words or pieces, and each becomes a number. That's why it can miscount the r's in strawberry.\n\n#ai #llm #tokens #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3800,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18021423764970504",
+  "permalink": "https://www.instagram.com/reel/DhF7wDpzF2x/",
+  "posted_at": "2026-12-18T14:08+00:00"
  },
  {
   "slug": "binary",
