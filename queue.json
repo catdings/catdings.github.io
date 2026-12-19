@@ -305,7 +305,11 @@
   "video_url": "https://catdings.github.io/v/binary-20261219-1800.mp4",
   "caption": "Binary, explained by cats. Give each finger a value, 1, 2, 4, 8, 16, and one hand counts to 31. That's binary: on and off can write every number, even letters.\n\n#binary #computerscience #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2833,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18112876301199483",
+  "permalink": "https://www.instagram.com/reel/DhIXzHASbqH/",
+  "posted_at": "2026-12-19T12:51+00:00"
  },
  {
   "slug": "sql-injection",
