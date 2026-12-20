@@ -318,7 +318,11 @@
   "video_url": "https://catdings.github.io/v/sql-injection-20261220-1800.mp4",
   "caption": "SQL injection, explained by cats. If a site glues your input into its database command, the right 'name' can delete a whole table. The fix: send the input separately as a parameter, so text stays text.\n\n#sqlinjection #cybersecurity #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2833,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18022295645748603",
+  "permalink": "https://www.instagram.com/reel/DhLDQ31gNOb/",
+  "posted_at": "2026-12-20T13:50+00:00"
  },
  {
   "slug": "cdn",
