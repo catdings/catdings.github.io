@@ -331,7 +331,11 @@
   "video_url": "https://catdings.github.io/v/cdn-20261221-1800.mp4",
   "caption": "CDNs, explained by cats. A site from America loads instantly in Jakarta because you're not talking to America. A CDN keeps copies close to you, so each trip takes milliseconds, not a tenth of a second.\n\n#cdn #howtheinternetworks #indonesia #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 2667,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18030823289941328",
+  "permalink": "https://www.instagram.com/reel/DhNv8bNvtMH/",
+  "posted_at": "2026-12-21T14:59+00:00"
  },
  {
   "slug": "touchscreens",
