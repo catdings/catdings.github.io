@@ -370,7 +370,11 @@
   "video_url": "https://catdings.github.io/v/lookalike-links-20261224-1800.mp4",
   "caption": "Fake links, explained by cats. One swapped letter (rn for m) or a real name on the wrong side of the dots sends you to a fake login page. Read the domain right to left, or open the app yourself.\n\n#phishing #cybersecurity #scam #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3700,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18107210399418964",
+  "permalink": "https://www.instagram.com/reel/DhVh9x2ukoZ/",
+  "posted_at": "2026-12-24T15:31+00:00"
  },
  {
   "slug": "otp-scam",
