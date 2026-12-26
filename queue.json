@@ -396,7 +396,11 @@
   "video_url": "https://catdings.github.io/v/password-managers-20261226-1800.mp4",
   "caption": "Password managers, explained by cats. Reuse one password and one leak opens every account. A password manager makes a different random password for each site and locks them in a vault, so you only remember one.\n\n#passwords #cybersecurity #passwordmanager #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3867,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "17947918080388953",
+  "permalink": "https://www.instagram.com/reel/DhadXZqhy1x/",
+  "posted_at": "2026-12-26T13:27+00:00"
  },
  {
   "slug": "compression",
