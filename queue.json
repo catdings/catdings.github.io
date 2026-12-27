@@ -409,7 +409,11 @@
   "video_url": "https://catdings.github.io/v/compression-20261227-1800.mp4",
   "caption": "Zip files, explained by cats. A zip file doesn't delete anything. It writes a repeat once and leaves a short note pointing back to it, so 5,000 bytes of meows become 32, and unzip rebuilds every byte.\n\n#compression #howitworks #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3767,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18664619551042724",
+  "permalink": "https://www.instagram.com/reel/DhdLYyzo98A/",
+  "posted_at": "2026-12-27T14:48+00:00"
  },
  {
   "slug": "load-balancer",
