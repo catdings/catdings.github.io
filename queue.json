@@ -461,7 +461,11 @@
   "video_url": "https://catdings.github.io/v/undo-stack-20261231-1800.mp4",
   "caption": "Undo, explained by cats. Undo is a stack, like a pile of plates: every action goes on top and undo always takes the top one first. In Python that's append and pop.\n\n#python #datastructures #coding #CATding #tech #learnontiktok #catmemes",
   "thumb_offset_ms": 3167,
-  "status": "queued"
+  "status": "posted",
+  "tries": 1,
+  "media_id": "18113672657356164",
+  "permalink": "https://www.instagram.com/reel/DhnrfBFp1W8/",
+  "posted_at": "2026-12-31T16:40+00:00"
  },
  {
   "slug": "pin-lockout",
